@@ -1,8 +1,8 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling.
 
-## Next meeting is on 25th October 2021, 2.30pm - 3.30pm via Microsoft Teams
+## Next meeting is on 25th October 2021, 3.30pm - 4.30pm via Microsoft Teams
 
-## 13th September 2021, 2.30pm - 3.30pm via Microsoft Teams
+## 13th September 2021, 3.30pm - 4.30pm via Microsoft Teams
 
 **Before our meeting**, we were starting to think about the public output of the group and how we could make that available in a accessible way. This needed to be hosted in a place which was public, which we could all edit, which we could link to and share. It also needed to be a place where we could share files, templates, and resources. We had also made a start on a Glossary for sharing our discoveries related to accesible maths, but Google Docs did not feel like the right place for it.
 
