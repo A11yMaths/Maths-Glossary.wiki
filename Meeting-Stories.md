@@ -20,7 +20,7 @@ This is where we create stories about each meeting so that we know what we are t
 
 **Moving forward, we are focused on...**
 * Adding to and updating the [[Glossary|Glossary]] page.
-* Adding your mini-bio explaining your personal journey into maths accessibility on this page, prior to the next meeting (on 25th October 2021).  
+* Adding your mini-bio explaining your personal journey into maths accessibility on [[the contributors page|contributors]], prior to the next meeting (on 25th October 2021).  
 * Jason will look into upgrading Xerte as we at Brighton would love to use a copy of Lilian's Xerte and potentially contribute to future versions.
 
 **If you have questions or concerns**, you can contact Fiona MacNeill (f.macneill@brighton.ac.uk).
