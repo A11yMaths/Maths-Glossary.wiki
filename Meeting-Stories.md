@@ -1,5 +1,3 @@
-# Recounting our meetings
-
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling. 
 
 ## 13th September 2021 - Online Meeting via Microsoft Teams
