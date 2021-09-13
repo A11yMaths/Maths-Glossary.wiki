@@ -8,13 +8,13 @@ This is where we create stories about each meeting so that we know what we are t
 
 **So, we had a meeting** to share our practice and discuss whether GitHub might be a suitable home for our content. We also learnt about Lilian's Xerte project looking at [accessible file formats](https://xerte.york.ac.uk/play.php?template_id=2455#develop) that are available from Blackboard Ally.
 
-**As a team we**, resolved to develop the new A11yMaths GitHub organisation (a space for pulling together our resources) by adding pages to the wiki in the Maths Glossary project.
+**As a team we**, discussed things we have been working on and resolved to develop the new A11yMaths GitHub organisation (a space for pulling together our resources) by adding pages to the wiki in the Maths Glossary project.
 
-**Because of that**,
+**Because of that, we made**,
 * Jenny made a new [[new contributors page|contributors]] in the wiki.
 * Fiona started the structure of the [[Glossary|Glossary]] and will continue this as well as making updates.
 
-**Because of that**, we now have a collaborative workspace on GitHub where we can share resources.
+**Because of that, we now have** a collaborative workspace on GitHub where we can share resources.
 
 **If you want to look over our work**, you can review our artefacts in the new [A11yMaths Organisation on GitHub](https://github.com/A11yMaths). Fiona's Powerpoint template is also there in a repository for sharing files and templates [Accessibility Resources](https://github.com/A11yMaths/AccessibilityResources).
 
