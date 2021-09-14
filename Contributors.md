@@ -1,8 +1,11 @@
 
 ### Fiona MacNeill
 **Institution:** University of Brighton
+
 **Twitter handle:** [@fmacneill](https://twitter.com/fmacneill)
+
 **Interests:** RStats, RStudio, Hadley Wickham's Tidyverse packages for R/RStudio. Learning anything new about accessibility or UX design/research.
+
 **My Journey into Maths:** Thinking about this...
 
 ### Jason Bailey
