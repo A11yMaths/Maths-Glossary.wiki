@@ -12,7 +12,10 @@
 ### Jill Shacklock
 
 ### Lilian Soon
-
+**Institution:** University of York<br />
+**Role:** Educational Adviser (Social Science) <br />
+**Twitter handle:** @UoY_TEL, @xlearn, @ft30uk <br />
+**Interests:** Digital accessibility, Disabled students user research, STEM accessibility, Student Engagement. I help promote digital accessibility across the University and help to look after tools like Blackboard Ally, Xerte, Padlet, Texthelp Read&Write, EquatIO and Grackle. <br /> I maintain our progress on accessible maths on the (Accessible Equations site)[http://bit.ly/eaccess-equations2].
 
 ### Template
 **Institution:** <br />
