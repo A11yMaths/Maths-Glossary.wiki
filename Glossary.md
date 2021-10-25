@@ -24,7 +24,24 @@ For more information here is a [full list of notebook descriptions at the Edina 
 Live coding environment similar to a light-weight VLE. Organised around course or module structure and posing problems for students to solve either indivdiually or in groups. Includes social/chat-style tools for students to collaborate on solutions. Also provides discursive tools for students to ask for help with specific equations or problems. At present there is not much information on the [EdStem website](https://edstem.org/), beyond some screenshots, so it seems like quite a new solution.
 
 ### EquatIO (for Google apps)
-Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to create equations, formulas, mathematical and scientific notation, through voice, handwriting or typing at a keyboard. Includes graphing tools. Information on EquatIO.
+Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to create equations, formulas, mathematical and scientific notation, through voice, handwriting or typing at a keyboard. Includes graphing tools. [Information on EquatIO](https://www.texthelp.com/en-gb/products/equatio/).
 
 ## F
-### 
+
+## G
+
+## H
+### H5P
+Open source software for educators that is used to create interactive web experiences, for example interactive videos, quizzes and presentations. Creates HTML5 content and applications. Free to use and a paid version is available where integration with the VLE is required. When creating content H5P features helpful tools to help ensure that content is accessible such as clear alt text fields, clear feedback areas, and keyboard friendly navigation in most learning object types. For more information visit the [main H5P website](https://h5p.org/) and for the paid version you can visit the [H5P software as a service website](https://h5p.com/).
+
+### HTML Slidy
+Used to create accessible online presentations for web browsers using HTML and CSS code. This means that browser-based accessibility tools can be used to access and adjust slides (e.g., upto 500% magnification), code blocks and equations can be integrated as part of the slide. Slides can be operated using mouse and/or keyboard. Presentations are created as single XHTML files. Tags are used to define slides and slide elements, e.g. <div class=”slide”> … slide content ... </div>. Stylesheets are used to control formatting of slides. More information on Slidy at [this exemplar Slidy presentation](https://www.w3.org/Talks/Tools/Slidy2/#(1)) showing how to use the tool.
+
+### Jupyter Notebook
+Jupyter Notebooks is a open-source web application for building interactive textbook type activities using popular coding and data visualisation languages and libraries, including: Python, Julia, R, C++, Scheme, and Ruby. 40 different language are supported and notebooks can be shared using shared file storage, GitHub, or using the [public nbViewer site](https://nbviewer.org/). The tool can also plug into big data, allowing the use of pre-existing datasets to provide authentic activities for students to perform. More information at the [Jupyter Notebooks main website](https://jupyter.org/).
+**Related:** [Edina Noteable](#E)
+
+### LaTeX
+Typesetting/document preparation system for technical and scientific documentation. Available for Linux, Mac OS, Windows and online. The main issue with LaTex is that it is typically used to generate images of equations which are then included as part of learning materials. Images of equations are not accessible for students who use a screen reader or need to convert the equation into a different format (e.g., unicode). Therefore the syntax used in LaTex code can be more accessibly rendered in other tools such as [MathJax](#M) and [Numbas](#N) (based on MathJax). [Visit the LaTeX website for more information](https://www.latex-project.org/). 
+
+
