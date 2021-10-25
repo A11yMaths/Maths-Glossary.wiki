@@ -4,7 +4,7 @@ This is where we create stories about each meeting so that we know what we are t
 
 ## 25th October 2021, 3.30pm - 4.30pm via Microsoft Teams
 
-**Before our meeting**, we had set a loose plan to continue work on the [[Glossary|Glossary]], with the caveat that it is a busy time of year. Jenny had set us homework to add our mini-bios to the [[contributors|contributors]] section of the site. Jason was going to look into upgrading Xerte at University of Brighton so that we could adapt Lilian's 'best file formats' guide.
+**Before our meeting**, we had set a loose plan to continue work on the [[Glossary|Glossary]], with the caveat that it is a busy time of year. Jenny had set us homework to add our mini-bios to the [[contributors|contributors]] section of the site. Jason was going to look into upgrading Xerte at University of Brighton so that we could adapt Lilian's ['best file formats' guide](https://xerte.york.ac.uk/play.php?template_id=2455#develop).
 
 **So, we had a meeting** to catch-up on our progress and share things that we had learned during October. 
 * Fiona has added half the glossary to GitHub, which Jill and others has contributed to on [Google Docs](https://docs.google.com/document/d/1jEWzc8R50TLWSxzmA8G1s7m3hQ5lhPwpaJiESP9cdV0). Fiona added new items for Edina Noteable, EdStem, Jupyter Notebook, and Numbas. Some of which she learned about at the ALT conference. 
@@ -29,8 +29,8 @@ Jenny has a working group at Sheffield for staff working on accessible maths whi
 **If you want to look over our work**, you can view the main Accessibility Glossary repository and Accessibility Resource repository.
 
 **Moving forward, we are focused on...**
-* (Fiona's actions) Finishing porting the Glossary from Google Docs and finishing the University of Brighton iteration of the 'best file formats' Xerte.
-* (Jill, Fiona, Jason, Lesley, Luke) Please add your mini-bio explaining your personal journey into maths accessibility on the contributors page, prior to the next meeting (on 6th December 2021). If you don't have time, that is okay.
+* (Fiona's actions) Finishing porting the Glossary from [Google Docs](https://docs.google.com/document/d/1jEWzc8R50TLWSxzmA8G1s7m3hQ5lhPwpaJiESP9cdV0) and finishing the University of Brighton iteration of the 'best file formats' Xerte.
+* (Jill, Fiona, Jason, Lesley, Luke) Please add your mini-bio explaining your personal journey into maths accessibility on the [contributors page|contributors], prior to the next meeting (on 6th December 2021). If you don't have time, that is okay.
 
 **If you have questions or concerns**, you can contact Fiona MacNeill (f.macneill@brighton.ac.uk).
 
