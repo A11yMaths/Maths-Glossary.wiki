@@ -26,7 +26,7 @@ Jenny has a working group at Sheffield for staff working on accessible maths whi
 
 **Because of that, we now have** made some improvements to help make it easier to find the Glossary and the Contributors page.
 
-**If you want to look over our work**, you can view the main [[Accessibility Glossary repository | maths-glossary]] and [[Accessibility Resources repository | AccessibilityResources]].
+**If you want to look over our work**, you can view the main [Accessibility Glossary repository](https://github.com/A11yMaths/Maths-Glossary) and [Accessibility Resources repository](https://github.com/A11yMaths/AccessibilityResources).
 
 **Moving forward, we are focused on...**
 * (Fiona's actions) Finishing porting the Glossary from [Google Docs](https://docs.google.com/document/d/1jEWzc8R50TLWSxzmA8G1s7m3hQ5lhPwpaJiESP9cdV0) and finishing the University of Brighton iteration of the 'best file formats' Xerte.
