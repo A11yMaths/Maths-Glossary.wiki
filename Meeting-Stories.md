@@ -4,11 +4,11 @@ This is where we create stories about each meeting so that we know what we are t
 
 ## 13th September 2021, 3.30pm - 4.30pm via Microsoft Teams
 
-**Before our meeting**, we were starting to think about the public output of the group and how we could make that available in a accessible way. This needed to be hosted in a place which was public, which we could all edit, which we could link to and share. It also needed to be a place where we could share files, templates, and resources. We had also made a start on a Glossary for sharing our discoveries related to accesible maths, but Google Docs did not feel like the right place for it.
+**Before our meeting**, we were starting to think about the public output of the group and how we could make that available in an accessible way. This needed to be hosted in a place which was public, which we could all edit, which we could link to and share. It also needed to be a place where we could share files, templates, and resources. We had also made a start on a Glossary for sharing our discoveries related to accessible maths, but Google Docs did not feel like the right place for it.
 
 **So, we had a meeting** to share our practice and discuss whether GitHub might be a suitable home for our content. We also learnt about Lilian's Xerte project looking at [accessible file formats](https://xerte.york.ac.uk/play.php?template_id=2455#develop) that are available from Blackboard Ally.
 
-**As a team we**, discussed things we have been working on and resolved to develop the new A11yMaths GitHub organisation (a space for pulling together our resources) by adding pages to the wiki in the Maths Glossary project.
+**As a team we** discussed things we have been working on and resolved to develop the new A11yMaths GitHub organisation (a space for pulling together our resources) by adding pages to the wiki in the Maths Glossary project.
 
 **Because of that, we made**,
 * Jenny made a new [[new contributors page|contributors]] in the wiki.
