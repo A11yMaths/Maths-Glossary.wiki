@@ -30,7 +30,7 @@ Jenny has a working group at Sheffield for staff working on accessible maths whi
 
 **Moving forward, we are focused on...**
 * (Fiona's actions) Finishing porting the Glossary from [Google Docs](https://docs.google.com/document/d/1jEWzc8R50TLWSxzmA8G1s7m3hQ5lhPwpaJiESP9cdV0) and finishing the University of Brighton iteration of the 'best file formats' Xerte.
-* (Jill, Fiona, Jason, Lesley, Luke) Please add your mini-bio explaining your personal journey into maths accessibility on the [contributors page | contributors], prior to the next meeting (on 6th December 2021). If you don't have time, that is okay.
+* (Jill, Fiona, Jason, Lesley, Luke) Please add your mini-bio explaining your personal journey into maths accessibility on the [[contributors page | contributors]], prior to the next meeting (on 6th December 2021). If you don't have time, that is okay.
 
 **If you have questions or concerns**, you can contact Fiona MacNeill (f.macneill@brighton.ac.uk).
 
