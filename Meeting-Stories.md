@@ -1,6 +1,41 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling.
 
-## Next meeting is on 25th October 2021, 3.30pm - 4.30pm via Microsoft Teams
+## Next meeting: Monday 6th December 2021, 3.30pm - 4.30pm via Microsoft Teams
+
+## 25th October 2021, 3.30pm - 4.30pm via Microsoft Teams
+
+**Before our meeting**, we had set a loose plan to continue work on the [[Glossary|Glossary]], with the caveat that it is a busy time of year. Jenny had set us homework to add our mini-bios to the [[contributors|contributors]] section of the site. Jason was going to look into upgrading Xerte at University of Brighton so that we could adapt Lilian's 'best file formats' guide.
+
+**So, we had a meeting** to catch-up on our progress and share things that we had learned during October. 
+* Fiona has added half the glossary to GitHub, which Jill and others has contributed to on [Google Docs](https://docs.google.com/document/d/1jEWzc8R50TLWSxzmA8G1s7m3hQ5lhPwpaJiESP9cdV0). Fiona added new items for Edina Noteable, EdStem, Jupyter Notebook, and Numbas. Some of which she learned about at the ALT conference. 
+* Lilian and Jenny have added their [[contributor|contributors]] bios on GitHub. 
+* Lilian has added a [Resources by University](https://github.com/A11yMaths/AccessibilityResources/wiki/Resources-by-University) page on the [Accessibility Resources Repository](https://github.com/A11yMaths/AccessibilityResources) on GitHub and has been adding links. Fiona contributed to the page today as well.
+* Jason, Fiona and colleagues got Xerte up and running.
+* Lilian told us about a presentation that she had given for students providing four scenarios or proto-personae for accessible maths. These included: 
+   * Copy and pasters who work with PDFs (note-taking); 
+   * Zooming into maths (MathJax, view at 200%); 
+   * People who need to listen to maths;
+   * People who want to write digital maths
+
+Lilian shared materials from the event - details below:
+L. Soon's presentation for Texthelp inclusive festival: half hour, requires registration, but then you can access recordings from all day - [presentation slides](https://docs.google.com/presentation/d/1A1EErWyTKq_Ic8w-1f_WmeP3AdHZDN5dgPU3imM4zKI/edit?usp=sharing) and [presentation recording](https://events.streamgo.live/festival-of-inclusive-education/register).
+
+Jenny has a working group at Sheffield for staff working on accessible maths which has inspired Lilian. Lilian has started an Accessible Maths Working Group at York. They had 6 departments involved in the accessible maths project over summer. Social Science lecturers who are using Latex, or  R Users, are the first ones forming the group, and we will then expand to include mathtype users and other departments.
+
+**As a team we** welcomed Luke Searle from University of Southampton. We then took a tour of the GitHub repositories and explained the group and how we take turns taking notes on the Google doc while each of us speaks and shares.
+
+**Because of that, we now have** made some improvements to help make it easier to find the Glossary and the Contributors page.
+
+**If you want to look over our work**, you can view the main Accessibility Glossary repository and Accessibility Resource repository.
+
+**Moving forward, we are focused on...**
+* (Fiona's actions) Finishing porting the Glossary from Google Docs and finishing the University of Brighton iteration of the 'best file formats' Xerte.
+* (Jill, Fiona, Jason, Lesley, Luke) Please add your mini-bio explaining your personal journey into maths accessibility on the contributors page, prior to the next meeting (on 6th December 2021). If you don't have time, that is okay.
+
+**If you have questions or concerns**, you can contact Fiona MacNeill (f.macneill@brighton.ac.uk).
+
+
+**Next meeting 6 Dec 3.30pm**
 
 ## 13th September 2021, 3.30pm - 4.30pm via Microsoft Teams
 
@@ -11,12 +46,12 @@ This is where we create stories about each meeting so that we know what we are t
 **As a team we** discussed things we have been working on and resolved to develop the new A11yMaths GitHub organisation (a space for pulling together our resources) by adding pages to the wiki in the Maths Glossary project.
 
 **Because of that, we made**,
-* Jenny made a new [[new contributors page|contributors]] in the wiki.
+* Jenny made a [[new contributors page|contributors]] in the wiki.
 * Fiona started the structure of the [[Glossary|Glossary]] and will continue this as well as making updates.
 
 **Because of that, we now have** a collaborative workspace on GitHub where we can share resources.
 
-**If you want to look over our work**, you can review our artefacts in the new [A11yMaths Organisation on GitHub](https://github.com/A11yMaths). Fiona's Powerpoint template is also there in a repository for sharing files and templates [Accessibility Resources](https://github.com/A11yMaths/AccessibilityResources).
+**If you want to look over our work**, you can review our artefacts in the new [A11yMaths Organisation on GitHub](https://github.com/A11yMaths). Fiona's PowerPoint template is also there in a repository for sharing files and templates [Accessibility Resources](https://github.com/A11yMaths/AccessibilityResources).
 
 **Moving forward, we are focused on...**
 * Adding to and updating the [[Glossary|Glossary]] page.
