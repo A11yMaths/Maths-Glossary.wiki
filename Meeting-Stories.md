@@ -15,8 +15,7 @@ Fiona got in contact with Christian at Newcastle University and [Numbas](https:/
 ### So, we had a meeting...
 ...to catch-up, introduce new members Christian and Gavin to the group and to learn about some of the things that we are working on at the moment.
 * Jill mentioned Lilian's materials from Texthelp inclusive festival: [presentation slides](https://docs.google.com/presentation/d/1A1EErWyTKq_Ic8w-1f_WmeP3AdHZDN5dgPU3imM4zKI/edit?usp=sharing) and [presentation recording](https://events.streamgo.live/festival-of-inclusive-education/register). If you haven't checked these out yet, here they are again.
-* Lilian is presenting tomorrow at a Digital Collaboration event open to all. Session is 2.30pm tomorrow, [get your free ticket via Eventbrite](https://www.eventbrite.co.uk/e/digital-collaboration-2021-tickets-207957766277?aff=skillsguides).
-* Christian told us about 
+* to share news. Lilian is presenting tomorrow at a Digital Collaboration event open to all. Session is 2.30pm tomorrow, [get your free ticket via Eventbrite](https://www.eventbrite.co.uk/e/digital-collaboration-2021-tickets-207957766277?aff=skillsguides).
 
 ### As a group we...
 ...welcomed Christian from Newcastle and Numbas, and Brian from [Brickfield Education Labs](https://www.brickfield.ie/). Check out Brickfield Education Labs guides for [mapping Moodle Activities to Universal Design for Learning UDL](https://www.brickfield.ie/moodle-universal-design-for-learning-guide/).
