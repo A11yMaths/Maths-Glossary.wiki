@@ -32,7 +32,7 @@ Fiona got in contact with Christian at Newcastle University and [Numbas](https:/
 
 ### Moving forward, we are focused on...
 * Figuring out who can take over hosting the group meetings from Fiona M who is leaving her role at Brighton (we can stay in touch via ALT, [LinkedIn](https://www.linkedin.com/in/fionamacneill/), and [my website has my contact details](https://fionamacneill.co.uk).
-* The group also needs a new note taking person (you don’t need to keep this style of note taking either – I just find it slightly more motivating than the usual dry bullet points 😊).
+* The group also needs a new note taking person, who does not need to be the person who hosts (you don’t need to keep this style of note taking either – I just find it slightly more motivating than the usual dry bullet points 😊).
 
 ### If you have questions or concerns... 
 ...you can contact Fiona MacNeill (f.macneill@brighton.ac.uk) until 21st January.
