@@ -18,13 +18,13 @@ Fiona got in contact with Christian at Newcastle University and [Numbas](https:/
 * to share news. Lilian is presenting tomorrow at a Digital Collaboration event open to all. Session is 2.30pm tomorrow, [get your free ticket via Eventbrite](https://www.eventbrite.co.uk/e/digital-collaboration-2021-tickets-207957766277?aff=skillsguides).
 
 ### As a group we...
-...welcomed Christian from Newcastle and Numbas, and Brian from [Brickfield Education Labs](https://www.brickfield.ie/). Check out Brickfield Education Labs guides for [mapping Moodle Activities to Universal Design for Learning UDL](https://www.brickfield.ie/moodle-universal-design-for-learning-guide/).
+...welcomed Christian from Newcastle and Numbas, and Gavin from [Brickfield Education Labs](https://www.brickfield.ie/). Check out Brickfield Education Labs guides for [mapping Moodle Activities to Universal Design for Learning UDL](https://www.brickfield.ie/moodle-universal-design-for-learning-guide/).
 
 ### Because of that, we now have...
 * learned about Chirun (formerly called Course Builder) from Christian which is [now documented and available on GitHub](https://github.com/chirun-ncl/chirun). Chirun allows instructors who use LaTex to write their notes to reproduce that content as HTML with maths rendered using MathJax. This was zoomable without pixelation and Christian also showed us a demo of how this looked in Canvas as an HTML page, which was super helpful to see.
 * We discussed the future and editing maths content natively in HTML as opposed to having to re-compile content from LaTex. We also talked about handwritten maths and approaches to digitising the content, including use of screenshots with [EquatIO](https://equatio.texthelp.com/).
 * Christian also mentioned [PreTeXt](https://pretextbook.org/), a tool from the US for creating MathJax powered online text books (to-do for Fiona: add this to the Maths Glossary too!). Here is a nice example of a [Calculus textbook](https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic/index.html) if you would like to see it in action.
-* Brian also gave us a demo of how the maths editor functions in Moodle. Which looked great and very straightforward.
+* Gavin also gave us a demo of how the maths editor functions in Moodle. Which looked great and very straightforward.
 * We discussed general issues with MathType and rendering maths in Blackboard. Including the [need to repeatedly copy and paste in MathJax code](https://docs.google.com/document/d/1Br6zkEMQrdJohiLsk8pRZn75z-8efbg8pWUjGuAV1bU/edit) and this is impacting loading times Blackboard content pages (making it difficult to quickly edit content). This also included issues with maths in test questions, which [Jenny has helpfully written a page about Math in test questions in Blackboard](https://www.sheffield.ac.uk/apse/digital/blackboard/maths-tests).
 
 ### If you want to look over our work...
