@@ -1,6 +1,44 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling.
 
-## Next meeting: Monday 6th December 2021, 3.30pm - 4.30pm via Microsoft Teams
+## Next meeting: Monday January 17th 2022 from 3.30pm - 4.30pm
+
+## 6th December 2021, 3.30pm - 4.30pm via Microsoft Teams
+
+### Actions:
+- Completed: Xerte upgrade at Uni of Brighton so that we can adapt Lilian's ['best file formats' guide](https://xerte.york.ac.uk/play.php?template_id=2455#develop).
+- Ongoing: Add our mini-bios to the [[contributors|contributors]] section of the site.
+- Ongoing: continue work on the [[Glossary|Glossary]], add the infromation about [Chirun](https://github.com/chirun-ncl/chirun) to the Maths Glossary. If you would like to contribute we can add you to the GitHub (let Fiona, Lilian, or Jill know).
+
+### Before our meeting
+Fiona got in contact with Christian at Newcastle University and Numbas and asked if he would like to come along to the meeting. The group is steadily developing and we now have folks from the England, Scotland, and Ireland. We also have folks who use Blackboard, Moodle, and Canvas. Prior to the meeting there were some discussions via email about support for MathJax in Blackboard Ultra. You can take a look at this [information in our group Google doc](https://docs.google.com/document/d/1Br6zkEMQrdJohiLsk8pRZn75z-8efbg8pWUjGuAV1bU/edit) (where rough notes go to live).
+
+### So, we had a meeting...
+...to catch-up, introduce new members Christian and Gavin to the group and to learn about some of the things that we are working on at the moment.
+* Jill mentioned Lilian's materials from Texthelp inclusive festival: [presentation slides](https://docs.google.com/presentation/d/1A1EErWyTKq_Ic8w-1f_WmeP3AdHZDN5dgPU3imM4zKI/edit?usp=sharing) and [presentation recording](https://events.streamgo.live/festival-of-inclusive-education/register). If you haven't checked these out yet, here they are again.
+* Lilian is presenting tomorrow at a Digital Collaboration event open to all. Session is 2.30pm tomorrow, [get your free ticket via Eventbrite](https://www.eventbrite.co.uk/e/digital-collaboration-2021-tickets-207957766277?aff=skillsguides).
+* Christian told us about 
+
+### As a group we...
+...welcomed Christian from Newcastle and Numbas, and Brian from [Brickfield Education Labs](https://www.brickfield.ie/). Check out Brickfield Education Labs guides for [mapping Moodle Activities to Universal Design for Learning UDL](https://www.brickfield.ie/moodle-universal-design-for-learning-guide/).
+
+### Because of that, we now have...
+* learned about Chirun (formerly called Course Builder) from Christian which is [now documented and available on GitHub](https://github.com/chirun-ncl/chirun). Chirun allows instructors who use LaTex to write their notes to reproduce that content as HTML with maths rendered using MathJax. This was zoomable without pixelation and Christian also showed us a demo of how this looked in Canvas as an HTML page, which was super helpful to see.
+* We discussed the future and editing maths content natively in HTML as opposed to having to re-compile content from LaTex. We also talked about handwritten maths and approaches to digitising the content, including use of screenshots and [Equatio](https://equatio.texthelp.com/).
+* Brian also gave us a demo of how the maths editor functions in Moodle. Which looked great and very straightforward.
+* We discussed general issues with MathType and rendering maths in Blackboard. Including the [need to repeatedly copy and paste in MathJax code](https://docs.google.com/document/d/1Br6zkEMQrdJohiLsk8pRZn75z-8efbg8pWUjGuAV1bU/edit) and this is impacting loading times Blackboard content pages (making it difficult to quickly edit content). This also included issues with maths in test questions, which [Jenny has helpfully written a page about Math in test questions in Blackboard](https://www.sheffield.ac.uk/apse/digital/blackboard/maths-tests).
+
+### If you want to look over our work...
+...you can view the main [Accessibility Glossary repository](https://github.com/A11yMaths/Maths-Glossary) and [Accessibility Resources repository](https://github.com/A11yMaths/AccessibilityResources).
+
+### Moving forward, we are focused on...
+* Figuring out who can take over hosting the group meetings from Fiona M who is leaving her role at Brighton (we can stay in touch via ALT, [LinkedIn](https://www.linkedin.com/in/fionamacneill/), and [my website has my contact details](https://fionamacneill.co.uk).
+* The group also needs a new note 
+
+### If you have questions or concerns... 
+...you can contact Fiona MacNeill (f.macneill@brighton.ac.uk) until 21st January.
+
+### Next meeting: Monday January 17th 2022 from 3.30pm - 4.30pm
+
 
 ## 25th October 2021, 3.30pm - 4.30pm via Microsoft Teams
 
