@@ -52,7 +52,9 @@ Jupyter Notebooks is an open-source web application for building interactive tex
 ### LaTeX
 Typesetting/document preparation system for technical and scientific documentation. Available for Linux, macOS, Windows and online. The main issue with LaTeX is that it is typically used to generate images of equations, which are then included as part of learning materials. Images of equations are not accessible for students who use a screen reader or need to convert the equation into a different format (e.g., Unicode). Therefore, the syntax used in LaTeX code can be more accessibly rendered in other tools such as [MathJax](#M) and [Numbas](#N) (based on MathJax). [Visit the LaTeX website for more 
 information](https://www.latex-project.org/).
- 
+
+###LaTeXML
+An option for transforming LaTeX to XML. More details on the [LaTeXML site](https://math.nist.gov/~BMiller/LaTeXML/)
 
 ## M
 ### MathJax
