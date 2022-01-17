@@ -77,6 +77,9 @@ Maths electronic assessment tool for creating tests. [LaTeX format equations](ht
 ### RMarkdown 
 RMarkdown allows output of HTML that can be rendered with MathJax which works well with assistive technologies. The Learning and Teaching Hub at University of Bath have guidance on [using RMarkdown to create content](https://teachinghub.bath.ac.uk/accessible-maths-with-rmarkdown-guidance/).
 
+### RStudio
+An open source Integrated Development Environment (IDE) for using the programming language R for data analysis and graphing. Information is given about the digital accessibility of R  on the [support pages](https://support.rstudio.com/hc/en-us/articles/360044226673-RStudio-Accessibility-Features).
+
 ## S
 ### SPSS
 A statistical software package. Information from the makers IBM on [their website](https://www.ibm.com/uk-en/products/spss-statistics).
