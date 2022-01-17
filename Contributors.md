@@ -31,6 +31,12 @@
 **Twitter handle:**  <br />
 **Interests:**  <br />
 
+### Gavin Henrick
+**Institution:** Brickfield Education Labs<br />
+**Role:**  Co-Founder<br />
+**Twitter handle:**  @ghenrick <br />
+**Interests:** Digital Accessibility, Moodle Accessibility, Helping fix issues not just find them. We develop the Moodle Accessibility Toolkit - which is in Moodle 3.11 and available as a subscription for Moodle 3.9, 3.10 and 3.11. <br />
+
 ### Template
 **Institution:** <br />
 **Role:**  <br />
