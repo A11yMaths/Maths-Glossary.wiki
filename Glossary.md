@@ -33,7 +33,7 @@ Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to cre
 
 ## G
 ### Grackle
-Lilian will add this...
+Grackle is an accessibility checker for Google Docs, and can help to generate more accessible PDFs (compared to saving as a PDF from Google Docs). [About Grackledocs](https://www.grackledocs.com/).
 
 ## H
 ### H5P
