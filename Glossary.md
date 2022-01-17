@@ -6,6 +6,9 @@ Ally is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sis
 ### Beamer
 [Beamer](https://latex-beamer.com/) (~Bee-muh) is a LaTeX editor for creating slides featuring overlays and animation. It is an alternative to PowerPoint and provides support for more complex mathematical notation. Use Beamer to create macros for use within a LaTeX source file. Using Beamer requires knowledge of LaTeX. In terms of accessibility the drawback is that the output is PDF and therefore extra work may be needed to ensure that the content is tagged for accessibility and that the equations contained have the correct descriptive information.
 
+### Brickfield
+[Brickfield](https://www.brickfield.ie/brickfield-accessibility-toolkit/) Moodle Accessibility Toolkit is a plugin for the Moodle VLE for finding issues in Moodle content, fixing the content automatically and using triage interfaces and futureproofing the platform with improvements to the Moodle workflows and user interface. It enables students to download alternative document formats from the file resources uploaded by the teacher including as Word Documents, Tagged PDFs, Mp3 - with seven different speed, .mobi, epub, daisy and braille.
+
 ## C
 ### ChromeVox
 Built-in screen reader for Chromebooks. Can be turned on or off by pressing Ctrl+Alt+z. [Help on using ChromeVox](https://support.google.com/chromebook/answer/7031755?hl=en-GB).
