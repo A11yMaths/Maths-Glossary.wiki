@@ -1,12 +1,3 @@
-
-### Fiona MacNeill
-**Institution:** <br />
-**Role:**  <br />
-**Twitter handle:**  <br />
-**Interests:**  <br />
-
-### Jason Bailey
-
 ### Jenny Hughes/Steel
 **Institution:** University of Sheffield <br />
 **Role:** Digital Learning Advisor (Faculty of Science) <br />
@@ -36,6 +27,12 @@
 **Role:**  Co-Founder<br />
 **Twitter handle:**  @ghenrick <br />
 **Interests:** Digital Accessibility, Moodle Accessibility, Helping fix issues not just find them. We develop the Moodle Accessibility Toolkit - which is in Moodle 3.11 and available as a subscription for Moodle 3.9, 3.10 and 3.11. <br />
+
+### Fiona MacNeill
+**Institution: Formerly University of Brighton** <br />
+**Role:**  <br />
+**Twitter handle: @fmacneill**  <br />
+**Interests:**  <br />
 
 ### Template
 **Institution:** <br />
