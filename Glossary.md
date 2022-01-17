@@ -50,7 +50,9 @@ Jupyter Notebooks is an open-source web application for building interactive tex
 
 ## L
 ### LaTeX
-Typesetting/document preparation system for technical and scientific documentation. Available for Linux, macOS, Windows and online. The main issue with LaTeX is that it is typically used to generate images of equations, which are then included as part of learning materials. Images of equations are not accessible for students who use a screen reader or need to convert the equation into a different format (e.g., Unicode). Therefore, the syntax used in LaTeX code can be more accessibly rendered in other tools such as [MathJax](#M) and [Numbas](#N) (based on MathJax). [Visit the LaTeX website for more information](https://www.latex-project.org/). 
+Typesetting/document preparation system for technical and scientific documentation. Available for Linux, macOS, Windows and online. The main issue with LaTeX is that it is typically used to generate images of equations, which are then included as part of learning materials. Images of equations are not accessible for students who use a screen reader or need to convert the equation into a different format (e.g., Unicode). Therefore, the syntax used in LaTeX code can be more accessibly rendered in other tools such as [MathJax](#M) and [Numbas](#N) (based on MathJax). [Visit the LaTeX website for more 
+information](https://www.latex-project.org/).
+ 
 
 ## M
 ### MathJax
@@ -70,6 +72,7 @@ Maths electronic assessment tool for creating tests. [LaTeX format equations](ht
 ## Q
 
 ## R
+RMarkdown allows output of HTML that can be rendered with MathJax which works well with assistive technologies. The Learning and Teaching Hub at University of Bath have guidance on [using RMarkdown to create content](https://teachinghub.bath.ac.uk/accessible-maths-with-rmarkdown-guidance/).
 
 ## S
 
