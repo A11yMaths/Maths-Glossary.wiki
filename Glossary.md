@@ -78,6 +78,8 @@ Maths electronic assessment tool for creating tests. [LaTeX format equations](ht
 RMarkdown allows output of HTML that can be rendered with MathJax which works well with assistive technologies. The Learning and Teaching Hub at University of Bath have guidance on [using RMarkdown to create content](https://teachinghub.bath.ac.uk/accessible-maths-with-rmarkdown-guidance/).
 
 ## S
+### SPSS
+A statistical software package. Information from the makers IBM on [their website](https://www.ibm.com/uk-en/products/spss-statistics).
 
 ## T
 
