@@ -19,7 +19,7 @@
 **Twitter handle:** @jillshackers <br />
 **Interests:** Digital accessibility, digital communication, digital skills development. I am keen to raise awareness of accessibility issues and solutions. I have worked for an IT department in HE for 36 years and have in the past taught maths at various levels from primary to undergraduate on a part time, and sometimes voluntary, basis.<br />
 
-### Lilian Soon
+### Lilian Joy
 **Institution:** University of York<br />
 **Role:** Educational Adviser (Social Science) <br />
 **Twitter handle:** @UoY_TEL, @xlearn, @ft30uk <br />
