@@ -23,8 +23,8 @@ For more information here is a [full list of notebook descriptions at the Edina 
 ### EdStem
 Live coding environment similar to a light-weight VLE. Organised around course or module structure and posing problems for students to solve either individually or in groups. Includes social/chat-style tools for students to collaborate on solutions. Also provides discursive tools for students to ask for help with specific equations or problems. At present there is not much information on the [EdStem website](https://edstem.org/), beyond some screenshots, so it seems like quite a new solution.
 
-### EquatIO (for Google apps)
-Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to create equations, formulas, mathematical and scientific notation, through voice, handwriting or typing at a keyboard. Includes graphing tools. [Information on EquatIO](https://www.texthelp.com/en-gb/products/equatio/).
+### EquatIO
+Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to create equations, formulas, mathematical and scientific notation, through voice, handwriting or typing at a keyboard. Good for beginners and LaTeX users. Includes graphing tools. [Information on EquatIO](https://www.texthelp.com/en-gb/products/equatio/). Also see [Uni of York resources](https://xerte.york.ac.uk/play.php?template_id=2036#Equatio)
 
 ## F
 
