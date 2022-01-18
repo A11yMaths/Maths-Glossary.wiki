@@ -1,6 +1,6 @@
 ## A
 ### Ally or Blackboard Ally
-Ally is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sister-product for other types of websites). Ally has two key purposes: it provides guidance and feedback to instructors/page owners on the accessibility of their online information, and it allows the students/readers to download documents in a variety of accessible formats including audio (MP3), electronic braille, HTML, Tagged PDF, EPUB, BeeLine reader as well as machine translations into different languages. This enables students to receive information in a format that is accessible to them. More information on Blackboard Ally is available at [Blackboard's Ally website](https://ally.ac/index.html).
+[Ally](https://ally.ac/index.html) is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sister-product for other types of websites). Ally has two key purposes: it provides guidance and feedback to instructors/page owners on the accessibility of their online information, and it allows the students/readers to download documents in a variety of accessible formats including audio (MP3), electronic braille, HTML, Tagged PDF, EPUB, BeeLine reader as well as machine translations into different languages. This enables students to receive information in a format that is accessible to them. More information on Blackboard Ally is available at [Blackboard's Ally website](https://ally.ac/index.html).
 
 ## B
 ### Beamer
@@ -10,6 +10,10 @@ Ally is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sis
 [Brickfield](https://www.brickfield.ie/brickfield-accessibility-toolkit/) Moodle Accessibility Toolkit is a plugin for the Moodle VLE for finding issues in Moodle content, fixing the content automatically and using triage interfaces and futureproofing the platform with improvements to the Moodle workflows and user interface. It enables students to download alternative document formats from the file resources uploaded by the teacher including as Word Documents, Tagged PDFs, Mp3 - with seven different speed, .mobi, epub, daisy and braille.
 
 ## C
+### Chirun
+[Chirun](https://github.com/chirun-ncl/chirun) produces flexible and accessible course notes, in a variety of formats, from LaTeX or Markdown source. It is aimed primarily at notes in the mathematical sciences.
+Still early in development. There is [a web interface](https://mas-coursebuild.ncl.ac.uk/public/) or you can run it on your PC as a Python package. 
+
 ### ChromeVox
 Built-in screen reader for Chromebooks. Can be turned on or off by pressing Ctrl+Alt+z. [Help on using ChromeVox](https://support.google.com/chromebook/answer/7031755?hl=en-GB).
 
@@ -70,7 +74,7 @@ Mathematical Markup Language is used to display mathematical and scientific nota
 
 ## N
 ### Numbas
-Maths electronic assessment tool for creating tests. [LaTeX format equations](https://docs.numbas.org.uk/en/latest/latex.html), text-based content, videos, and interactive diagrams are supported. The tool is free and was developed at the University of Newcastle. Tests can be created as SCORM packages (Shareable Content Object Reference Model) and deployed via VLEs such as Blackboard and Moodle, so that student engagement and scores can be logged. [Numbas has shared database](https://numbas.mathcentre.ac.uk/search/?order_by=last_modified&status=ok&author=&tags=&usage=any&ability_framework=1&query=) of maths problems to provide a starting point for instructors' use. [More information at the Numbas website](https://www.numbas.org.uk/).
+Maths electronic assessment tool for creating tests. [LaTeX format equations](https://docs.numbas.org.uk/en/latest/latex.html), text-based content, videos, and interactive diagrams are supported. The tool is free and was developed at the University of Newcastle. Tests can be created as SCORM packages (Shareable Content Object Reference Model) and deployed via VLEs such as Blackboard and Moodle, so that student engagement and scores can be logged. [Numbas has shared database](https://numbas.mathcentre.ac.uk/explore) of maths problems to provide a starting point for instructors' use. [More information at the Numbas website](https://www.numbas.org.uk/).
 
 ## O
 
