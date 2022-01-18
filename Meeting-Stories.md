@@ -1,6 +1,44 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling.
 
-## Next meeting: Monday January 17th 2022 from 3.30pm - 4.30pm
+## Next meeting: Monday February 28th 2022 from 3.30pm - 4.30pm
+===
+## 17th January 2022, 3.30pm - 4.30pm via Zoom
+### Actions:
+- Updated glossary: Brickfield, Grackle, LaTeXML, Rstudio, RMarkdown, SPSS. 
+- Ongoing: Add our mini-bios to the [[contributors|contributors]] section of the site.
+- Ongoing: Continue work on the [[Glossary|Glossary]], add the information about [Chirun](https://github.com/chirun-ncl/chirun) to the Maths Glossary. If you would like to contribute we can add you to the GitHub (let Jenny, Lilian, or Jill know).
+- Let Fiona Macneill and/or Lilian Joy know if you’d like to join the JISC leadership group. 
+
+###Meeting notes:
+- Tucker MacNeill from Brighton joined the group. Welcome! 
+- Fiona handed over admin of documents to various group members. Ownership of this Github site will be handed to Jill. Lilian and Jenny will help to administer the group and run the meetings.
+- **Numbas** used at Brighton for assessments with maths in Blackboard.
+[Demo Numbas quizzes](https://numbas.mathcentre.ac.uk/exam/1973/numbas-website-demo/embed/) for reference, for those who have not seem them.
+- **Chirun** converts LaTeX into web page versions, making them accessible.
+A [Chirun example](https://chirun-ncl.github.io/sample_course/notes/latex_notes/index.html) for anyone has not seen it (very cool).
+**Lilian**
+* [Recording [Youtube 43m]](https://youtu.be/c4qzKHIeIdM) from 7 Dec Digital Collaboration event on accessible maths . [Slides](https://bit.ly/eaccess-maths7dec).
+* Alexandra Dias - publishing article on using RMD with students. Also provided [RMD sample content](https://vle.york.ac.uk/bbcswebdav/institution/E-Learning%20Development%20Team/Public/Bookdown%20example/_book/index.html) that York is aiming to turn into a template, like we have done for LaTeX - [see LaTeX template](https://xerte.york.ac.uk/play.php?template_id=2036#LaTeX).
+* [Feb 10 and 11 ATHEN STEM conference](https://athenpro.org/content/athen-virtual-conference). This conference is free for Speakers, ATHEN, and AHEAD Members. [Free journal articles](https://www.ahead.org/professional-resources/publications/jped).
+* Feb 17 - Equatio workshop with Texthelp at Uni of York - internal but you could ask Texthelp for help for the same at your Uni.
+**Fiona**
+* Superscript and subscript with Blackboard Ally tests. Mathjax a godsend as all formulas in HTML. Academics were introduced to this way of working and have all used this method.
+* Fiona has been using the [table generator tool](https://www.tablesgenerator.com/markdown_tables) to create tables, and then added accessibility tags to them. Exported from SPSS to HTML but trying to make the SPSS table accessible was difficult.
+* SPSS is not accessible so tests on this will be difficult for VI students and sometimes, a human helper is the best way forward - LJ.
+**Lesley**
+* Moodle quiz on R for timed exams. Using <pre> to maintain structure of anova table, making it more accessible for students (rather than an image of the table).
+* Sometimes staff insert tables (in Moodle or Blackboard) but these don’t have any cell lines to help students discern the rows and columns visually.
+* Staff don’t always use the table caption, they type this manually.
+* H5P - Staff could use H5P in Moodle for presentations but they are still using PowerPoint.
+* H5P less accessible and portable than Xerte.
+* Useful to think about exit strategy before adopting a workflow.
+**Accessible Formats**
+Formats for what? Save locally, editable, mobile viewing etc.
+**Headings**
+* Short documents, just have one heading 1, only use multiple heading 1s if you have a long document.
+* Fiona:Don't even talk about Microsoft's 'Title' style. We ended up with this [guidance for staff at Brighton](https://blogs.brighton.ac.uk/teachingcontingency/accessibility/sculpt/#structure). 
+
+
 
 ## 6th December 2021, 3.30pm - 4.30pm via Microsoft Teams
 
