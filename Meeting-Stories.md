@@ -1,7 +1,7 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling.
 
 ## Next meeting: Monday February 28th 2022 from 3.30pm - 4.30pm
-===
+
 ## 17th January 2022, 3.30pm - 4.30pm via Zoom
 ### Actions:
 - Updated glossary: Brickfield, Grackle, LaTeXML, Rstudio, RMarkdown, SPSS. 
@@ -9,7 +9,7 @@ This is where we create stories about each meeting so that we know what we are t
 - Ongoing: Continue work on the [[Glossary|Glossary]], add the information about [Chirun](https://github.com/chirun-ncl/chirun) to the Maths Glossary. If you would like to contribute we can add you to the GitHub (let Jenny, Lilian, or Jill know).
 - Let Fiona Macneill and/or Lilian Joy know if you’d like to join the JISC leadership group. 
 
-###Meeting notes:
+### Meeting notes:
 - Tucker MacNeill from Brighton joined the group. Welcome! 
 - Fiona handed over admin of documents to various group members. Ownership of this Github site will be handed to Jill. Lilian and Jenny will help to administer the group and run the meetings.
 - **Numbas** used at Brighton for assessments with maths in Blackboard.
