@@ -1,49 +1,50 @@
 ## A
-### Ally or Blackboard Ally
-[Ally](https://ally.ac/index.html) is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sister-product for other types of websites). Ally has two key purposes: it provides guidance and feedback to instructors/page owners on the accessibility of their online information, and it allows the students/readers to download documents in a variety of accessible formats including audio (MP3), electronic braille, HTML, Tagged PDF, EPUB, BeeLine reader as well as machine translations into different languages. This enables students to receive information in a format that is accessible to them. More information on Blackboard Ally is available at [Blackboard's Ally website](https://ally.ac/index.html).
+### [Ally](https://ally.ac/index.html) or Blackboard Ally
+Ally is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sister-product for other types of websites). Ally has two key purposes: it provides guidance and feedback to instructors/page owners on the accessibility of their online information, and it allows the students/readers to download documents in a variety of accessible formats including audio (MP3), electronic braille, HTML, Tagged PDF, EPUB, BeeLine reader as well as machine translations into different languages. This enables students to receive information in a format that is accessible to them. More information on Blackboard Ally is available at [Blackboard's Ally website](https://ally.ac/index.html).
 
 ## B
-### Beamer
-[Beamer](https://latex-beamer.com/) (~Bee-muh) is a LaTeX editor for creating slides featuring overlays and animation. It is an alternative to PowerPoint and provides support for more complex mathematical notation. Use Beamer to create macros for use within a LaTeX source file. Using Beamer requires knowledge of LaTeX. In terms of accessibility the drawback is that the output is PDF and therefore extra work may be needed to ensure that the content is tagged for accessibility and that the equations contained have the correct descriptive information.
+### [Beamer](https://latex-beamer.com/)
+Beamer (~Bee-muh) is a LaTeX editor for creating slides featuring overlays and animation. It is an alternative to PowerPoint and provides support for more complex mathematical notation. Use Beamer to create macros for use within a LaTeX source file. Using Beamer requires knowledge of LaTeX. In terms of accessibility the drawback is that the output is PDF and therefore extra work may be needed to ensure that the content is tagged for accessibility and that the equations contained have the correct descriptive information.
 
-### Brickfield
-[Brickfield](https://www.brickfield.ie/brickfield-accessibility-toolkit/) Moodle Accessibility Toolkit is a plugin for the Moodle VLE for finding issues in Moodle content, fixing the content automatically and using triage interfaces and futureproofing the platform with improvements to the Moodle workflows and user interface. It enables students to download alternative document formats from the file resources uploaded by the teacher including as Word Documents, Tagged PDFs, Mp3 - with seven different speed, .mobi, epub, daisy and braille.
+### [Brickfield](https://www.brickfield.ie/brickfield-accessibility-toolkit/)
+Brickfield Moodle Accessibility Toolkit is a plugin for the Moodle VLE for finding issues in Moodle content, fixing the content automatically and using triage interfaces and futureproofing the platform with improvements to the Moodle workflows and user interface. It enables students to download alternative document formats from the file resources uploaded by the teacher including as Word Documents, Tagged PDFs, Mp3 - with seven different speed, .mobi, epub, daisy and braille.
 
 ## C
-### Chirun
-[Chirun](https://github.com/chirun-ncl/chirun) produces flexible and accessible course notes, in a variety of formats, from LaTeX or Markdown source. It is aimed primarily at notes in the mathematical sciences.
+### [Chirun](https://github.com/chirun-ncl/chirun)
+Chirun produces flexible and accessible course notes, in a variety of formats, from LaTeX or Markdown source. It is aimed primarily at notes in the mathematical sciences.
 Still early in development. There is [a web interface](https://mas-coursebuild.ncl.ac.uk/public/) or you can run it on your PC as a Python package. 
 
-### ChromeVox
+### [ChromeVox](https://support.google.com/chromebook/answer/7031755?hl=en-GB)
 Built-in screen reader for Chromebooks. Can be turned on or off by pressing Ctrl+Alt+z. [Help on using ChromeVox](https://support.google.com/chromebook/answer/7031755?hl=en-GB).
 
 ## D
-### Desmos
-Free suite of maths software tools for students, including Desmos Graphing and Scientific Calculator. Can be used on Windows, Mac, Chromebook PCs and iPads. [Visit the Desmos website](https://www.desmos.com/) for more information.
+### [Desmos](https://www.desmos.com/)
+Desmos is a free suite of maths software tools for students, including Desmos Graphing and Scientific Calculator. Can be used on Windows, Mac, Chromebook 
+PCs and iPads. [Visit the Desmos website](https://www.desmos.com/) for more information.
 
 ## E
-### Edina Noteable
-Based on [Jupyter](#J) Notebooks this is an integrated solution for displaying learning content and tutorials, alongside equations and data visualisations. Developed by Edina based at the University of Edinburgh the tool offers subject-based notebook styles which draw upon libraries used in that field. The tool can also be used to deliver student assignments and feedback, based on the live use of data within the web-based notebook/s. Notebooks include: Standard Notebook (pandas and many standard data viz and calculation packages); SageMath Notebook; RStudio Notebook; R with Stan Notebook; Language and Machine Learning; Chemistry Notebook; Geospatial Notebook
+### [Edina Noteable](https://noteable.edina.ac.uk/)
+Based on [Jupyter](#J) Notebooks this is an integrated solution for displaying learning content and tutorials, alongside equations and data visualisations. Developed by Edina based at the University of Edinburgh, the tool offers subject-based notebook styles which draw upon libraries used in that field. The tool can also be used to deliver student assignments and feedback, based on the live use of data within the web-based notebook/s. Notebooks include: Standard Notebook (pandas and many standard data viz and calculation packages); SageMath Notebook; RStudio Notebook; R with Stan Notebook; Language and Machine Learning; Chemistry Notebook; Geospatial Notebook
 
-For more information here is a [full list of notebook descriptions at the Edina Notable site](https://noteable.edina.ac.uk/).
+For more information here is a [full list of notebook descriptions at the Edina Noteable site](https://noteable.edina.ac.uk/).
 
-### EdStem
+### [EdStem](https://edstem.org/)
 Live coding environment similar to a light-weight VLE. Organised around course or module structure and posing problems for students to solve either individually or in groups. Includes social/chat-style tools for students to collaborate on solutions. Also provides discursive tools for students to ask for help with specific equations or problems. At present there is not much information on the [EdStem website](https://edstem.org/), beyond some screenshots, so it seems like quite a new solution.
 
-### EquatIO
+### [EquatIO](https://www.texthelp.com/en-gb/products/equatio/)
 Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to create equations, formulas, mathematical and scientific notation, through voice, handwriting or typing at a keyboard. Good for beginners and LaTeX users. Includes graphing tools. [Information on EquatIO](https://www.texthelp.com/en-gb/products/equatio/). Also see [Uni of York resources](https://xerte.york.ac.uk/play.php?template_id=2036#Equatio)
 
 ## F
 
 ## G
-### Grackle
+### [Grackle](https://www.grackledocs.com/)
 Grackle is an accessibility checker for Google Docs, and can help to generate more accessible PDFs (compared to saving as a PDF from Google Docs). [About Grackledocs](https://www.grackledocs.com/).
 
 ## H
-### H5P
+### [H5P](https://h5p.org/)
 Open-source software for educators that is used to create interactive web experiences, for example interactive videos, quizzes and presentations. Creates HTML5 content and applications. Free to use, and a paid version is available where integration with the VLE is required. When creating content, H5P features helpful tools to help ensure that content is accessible such as clear alt text fields, clear feedback areas, and keyboard friendly navigation in most learning object types. For more information visit the [main H5P website](https://h5p.org/) and for the paid version you can visit the [H5P software as a service website](https://h5p.com/).
 
-### HTML Slidy
+### [HTML Slidy](https://www.w3.org/Talks/Tools/Slidy2/)
 Used to create accessible online presentations for web browsers using HTML and CSS code. This means that browser-based accessibility tools can be used to access and adjust slides (e.g., up to 500% magnification), code blocks and equations can be integrated as part of the slide. Slides can be operated using mouse and/or keyboard. Presentations are created as single XHTML files. Tags are used to define slides and slide elements, e.g. `<div class=”slide”> … slide content ... </div>`. Stylesheets are used to control formatting of slides. More information on Slidy at [this exemplar Slidy presentation](https://www.w3.org/Talks/Tools/Slidy2/#(1)) showing how to use the tool. 
 
 **Testing:** Has been tested with JAWS (July 2021), but JAWS users will need some guidance on using it. Also, some contrast issues with instructions text which is in grey as compared to the background. 
@@ -58,39 +59,44 @@ Jupyter Notebooks is an open-source web application for building interactive tex
 ## K
 
 ## L
-### LaTeX
+### [LaTeX](https://www.latex-project.org/)
 Typesetting/document preparation system for technical and scientific documentation. Available for Linux, macOS, Windows and online. The main issue with LaTeX is that it is typically used to generate images of equations, which are then included as part of learning materials. Images of equations are not accessible for students who use a screen reader or need to convert the equation into a different format (e.g., Unicode). Therefore, the syntax used in LaTeX code can be more accessibly rendered in other tools such as [MathJax](#M) and [Numbas](#N) (based on MathJax). [Visit the LaTeX website for more 
 information](https://www.latex-project.org/).
 
-### LaTeXML
+### [LaTeXML](https://math.nist.gov/~BMiller/LaTeXML/)
 An option for transforming LaTeX to XML. More details on the [LaTeXML site](https://math.nist.gov/~BMiller/LaTeXML/)
 
 ## M
-### MathJax
+### [MathJax](https://www.mathjax.org/)
 Open source cross-browser JavaScript library used to display mathematical notation in web browsers. Install MathJax on your server and link to web pages to display notation written in LaTeX or MathML markup. [More information at the MathJax website](https://www.mathjax.org/).
 
-### MathML
+### [MathML](https://www.w3.org/Math/)
 Mathematical Markup Language is used to display mathematical and scientific notation on web pages (standard HTML has no tags to markup mathematical expressions). MathML can also be used for print typesetting. MathML tags can describe the presentation as well as the semantics of an equation so that blind and visually impaired readers can understand the significance/role of individual elements and the meaning of the equations. Web pages need to call the MathsJax library in order to display information coded with MathML. [Information on MathML](https://www.w3.org/Math/).
 
 ## N
-### Numbas
+### [Numbas](https://www.numbas.org.uk/)
 Maths electronic assessment tool for creating tests. [LaTeX format equations](https://docs.numbas.org.uk/en/latest/latex.html), text-based content, videos, and interactive diagrams are supported. The tool is free and was developed at the University of Newcastle. Tests can be created as SCORM packages (Shareable Content Object Reference Model) and deployed via VLEs such as Blackboard and Moodle, so that student engagement and scores can be logged. [Numbas has shared database](https://numbas.mathcentre.ac.uk/explore) of maths problems to provide a starting point for instructors' use. [More information at the Numbas website](https://www.numbas.org.uk/).
 
 ## O
 
 ## P
+### [plasTeX](https://github.com/plastex/plastex)
+A Python package that converts LaTeX documents into a variety of formats, including HTML.
 
 ## Q
 
 ## R
-### RMarkdown 
+### [reveal.js](https://revealjs.com/)
+reveal.js is an open source HTML presentation framework.
+
+### [RMarkdown](https://rmarkdown.rstudio.com/)
 RMarkdown allows output of HTML that can be rendered with MathJax which works well with assistive technologies. The Learning and Teaching Hub at University of Bath have guidance on [using RMarkdown to create content](https://teachinghub.bath.ac.uk/accessible-maths-with-rmarkdown-guidance/).
 
-### RStudio
+### [RStudio](https://www.rstudio.com/)
 An open source Integrated Development Environment (IDE) for using the programming language R for data analysis and graphing. Information is given about the digital accessibility of R  on the [support pages](https://support.rstudio.com/hc/en-us/articles/360044226673-RStudio-Accessibility-Features).
 
 ## S
-### SPSS
+### [SPSS](https://www.ibm.com/uk-en/products/spss-statistics)
 A statistical software package. Information from the makers IBM on [their website](https://www.ibm.com/uk-en/products/spss-statistics).
 
 ## T
