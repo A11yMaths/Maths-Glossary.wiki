@@ -1,4 +1,4 @@
-This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. The format is based on Pixar's template for story telling.
+This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. 
 
 ## Next meeting: Monday February 28th 2022 from 3.30pm - 4.30pm
 
@@ -41,7 +41,7 @@ Formats for what? Save locally, editable, mobile viewing etc.
 
 
 ## 6th December 2021, 3.30pm - 4.30pm via Microsoft Teams
-
+(The meeting notes below are formated based on Pixar's template for story telling.)
 ### Actions:
 - Completed: Xerte upgrade at Uni of Brighton so that we can adapt Lilian's ['best file formats' guide](https://xerte.york.ac.uk/play.php?template_id=2455#develop).
 - Ongoing: Add our mini-bios to the [[contributors|contributors]] section of the site.
