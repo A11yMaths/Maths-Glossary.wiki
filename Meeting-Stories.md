@@ -1,6 +1,6 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. 
 
-## Next meeting: 
+## Next meeting: 14 April, 3pm to 4pm
 
 ## February 28th 2022, 3.30pm - 4.30pm via Zoom
 ### Actions:
