@@ -1,6 +1,18 @@
 This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. 
 
-## Next meeting: Monday February 28th 2022 from 3.30pm - 4.30pm
+## Next meeting: 
+
+## February 28th 2022, 3.30pm - 4.30pm via Zoom
+### Actions:
+- Lilian to ask JISC for support to advertise and run an accessible maths webinar on 19 May.
+- Luke to invite STACK, Edinburgh to join the group.
+- Jill to ask LaTeX about progress on more accessible outputs from LaTeX.
+- All to have a think about a possible webinar on 19 May, title, description etc.
+### Meeting notes:
+- Feedback on [ATHEN STEM conference](https://athenpro.org/content/2022-STEM-Schedule): Lilian reported back from this conference. Mostly US but very useful conference for finding out what others are doing in the field of accessible maths. It looks as if there is no magic solution. Other people are doing similar things to what we are already doing. [Zach Lattin's](https://www.linkedin.com/in/zach-lattin-b8393b1b2) keynote and the whole conference was very inspiring - could we run a similar conference in the UK? 
+- 19 May GAAD, we could run a one-hour Accessible Equations webinar, inviting people to present all they know about it to date. Invite people to review our web resources - what is missing from this? who else can contribute?
+- Lilian's colleague, Gareth Walker, has created an introduction to R Bookdown resource that includes an example page with equations: [R Bookdown example and code](https://xerte.york.ac.uk/play.php?template_id=2036#RMarkdown). LJ will have a student intern help to create an example with accessibility advice built in.
+- Lilian ran an Equatio workshop at the Uni and created a worksheet that proved to be very useful to students learning to use Equatio. See [Workshop exercise Google Doc](https://xerte.york.ac.uk/play.php?template_id=2036#Equatio). Clicking the link will create a copy for anyone.
 
 ## 17th January 2022, 3.30pm - 4.30pm via Zoom
 ### Actions:
