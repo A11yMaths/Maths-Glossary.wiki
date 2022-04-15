@@ -1,6 +1,31 @@
-This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next week. 
+This is where we create stories about each meeting so that we know what we are taking forward and have a quick reference for the next meeting. 
 
-## Next meeting: 14 April, 3pm to 4pm
+## Next meeting: 16 May 2022, 3pm to 4pm via Zoom
+
+## 14 April 2022, 3pm to 4pm via Zoom
+
+### Actions:
+- Lilian to invite STACK and R contacts to join this group. 
+- Jill will see if there is a relevant Accessible Maths JISCmail list.
+- Lilian will arrange meeting with Mobius to discuss accessibility.
+- Lilian to contact Phil Anthony, Kent Webinars, about a session on Accessible Maths.
+- Liian will contact JISC about the name of the group.
+
+### Meeting notes:
+- **LaTeX**. Jill received a reply from Frank Mittelbach from the LaTeX project team on progress on accessible PDFs. See [2020-tagged-pdf-feasibility.pdf (latex-project.org)](https://www.latex-project.org/publications/2020-tagged-pdf-feasibility.pdf). Phase 2 is expected to be complete by the Fall release of LaTeX. Footnotes, Lists and Headings will be tagged. Maths is part of a later phase.
+- **Stack** and **R** contacts. STACK was mentioned at the Transforming Assessment webinar. Luke contacted Edinburgh Uni. Lilian to invite contacts for next meeting. 
+- **Mobius**. Uni of Dundee and Manchester use Mobius. There are pros and cons of using open source maths content and quiz engines like NUMBAS and STACK versus commercial systems like [Mobius](https://www.digitaled.com/mobius#) and [Summatic](https://summatic.co.uk/). All systems need to be evaluated for accessibility.
+- **Accessible Maths Webinar**. We felt 19 May is now too soon to organise something independently. Jill suggested we offer to deliver a session at the Kent webinar series. 
+- **Group name and size**. We had a discussion about how big this group should get. We would like to change the group name to JISC Accessible Maths Working Group.
+- **Networking tool**. [Topia.io](http://topia.io) may be useful when we run a conference day in the future.
+- **Github**. Gareth and Jill were added to the [A11yMaths Github site](https://github.com/A11yMaths/Maths-Glossary/wiki/Meeting-Stories). Lilian added links to Meeting Stories in both repositories.
+
+**Member updates - York**
+- Developing LaTeX template v1.1 that includes guidance on tables accessibility. Current template available from [Accessible Equations site](http://bit.ly/eaccess-equations2).
+- Article on p19: [Developing Digital Accessibility using R Markdown](https://www.york.ac.uk/staff/teaching/develop/forum/magazine/) by Alexandra Dias.
+
+**Member updates - Brighton**
+- BB Ultra has a new maths editor in development. Very interested in what this will be like. York are also looking out for this.
 
 ## February 28th 2022, 3.30pm - 4.30pm via Zoom
 ### Actions:
