@@ -21,7 +21,7 @@
 * **Institution:** University of Southampton
 * **Role:** Learning Designer
 * **Twitter handle:** [@LukedInLearning](https://twitter.com/LukedInLearning)
-* **Interests:** My main area of focus is currently in accessibility, recently supporting the role out of Blackboard Ally across the univeristy. I am also exploring creating accessible STEAM using digital skills. 
+* **Interests:** My main area of focus is currently improving accessibility, recently supporting the role of Blackboard Ally across the university. I am also exploring creating accessible STEAM using digital tools and platforms. Alongside this, I am very active in the University of Southampton's Social Mobility Network, having taken on the role of treasurer. 
 
 ### Gavin Henrick
 * **Institution:** Brickfield Education Labs
