@@ -18,10 +18,10 @@
 [How I came to work on accessible maths](https://elearningyork.wordpress.com/2021/09/27/accessible-maths/).
 
 ### Luke Searle
-* **Institution:**
-* **Role:** 
-* **Twitter handle:** 
-* **Interests:** 
+* **Institution:** University of Southampton
+* **Role:** Learning Designer
+* **Twitter handle:** [@LukedInLearning](https://twitter.com/LukedInLearning)
+* **Interests:** My main area of focus is currently in accessibility, recently supporting the role out of Blackboard Ally across the univeristy. I am also exploring creating accessible STEAM using digital skills. 
 
 ### Gavin Henrick
 * **Institution:** Brickfield Education Labs
