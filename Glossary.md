@@ -66,6 +66,9 @@ information](https://www.latex-project.org/).
 ### [LaTeXML](https://math.nist.gov/~BMiller/LaTeXML/)
 An option for transforming LaTeX to XML. More details on the [LaTeXML site](https://math.nist.gov/~BMiller/LaTeXML/)
 
+### [lwarp](https://ctan.org/pkg/lwarp?lang=en)
+A package to convert LaTeX to html. There is a [tutorial](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki) written by Nic Freeman at the University of Sheffield.
+
 ## M
 ### [MathJax](https://www.mathjax.org/)
 Open source cross-browser JavaScript library used to display mathematical notation in web browsers. Install MathJax on your server and link to web pages to display notation written in LaTeX or MathML markup. [More information at the MathJax website](https://www.mathjax.org/).
