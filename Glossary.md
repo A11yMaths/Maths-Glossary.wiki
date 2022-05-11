@@ -83,6 +83,9 @@ Maths electronic assessment tool for creating tests. [LaTeX format equations](ht
 ## O
 
 ## P
+
+### [Pandoc](https://pandoc.org/index.html) A tool that can convert documents between a wide range of file types. 
+
 ### [plasTeX](https://github.com/plastex/plastex)
 A Python package that converts LaTeX documents into a variety of formats, including HTML.
 
