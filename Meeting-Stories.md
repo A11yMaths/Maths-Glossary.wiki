@@ -17,7 +17,10 @@ The aim of this group is to progress accessible mathematical material across the
 - [Digital Accessibility Awareness Week - University of Westminster Tickets | Eventbrite](https://www.eventbrite.co.uk/e/digital-accessibility-awareness-week-university-of-westminster-tickets-337957970387) - featuring Jim Tyson, UCL.
 - We discussed the ATHEN STEM whitepaper on the state of maths accessibility in HE.  
 - We confirmed the line up for the 1 June [Jisc Accessibility Drop-in clinic](https://beta.jisc.ac.uk/training/accessibility-drop-in-clinic): Jill and Lilian to introduce, followed by Emma, Lilian and Cordelia, Luke and Konstantina.
-- Accessibility of Microsoft Equation Editor maths. On the whole it's accessible but it depends on whether screen reader manufacturers have made their software compatible to read out the maths. Software like Blackboard Ally can't detect the OLE object that is generated. 
+- Accessibility of tools:
+    - Microsoft Equation Editor maths. On the whole it's accessible and keyboard accessible, but it depends on whether screen reader manufacturers have made their software compatible to read out the maths. Software like Blackboard Ally can't detect the OLE object that is generated. 
+    - Wiris editor. The maths inserted currently displays as png which pixellates when zoomed in. The editor is harder to use for those with poor vision (small 'buttons'). 
+    - Mathjax doesn't have all the higher level maths notation yet which is one reason why LaTeX users are still keen on LaTeX.
 
 **Member updates - York**
 - [Mathpix tool for easily converting PDFs to other formats with accessible maths](https://youtu.be/4Q1Qj3Go3yI) [1m40s youtube]. Works well for Stage 1 level of mathematics. Upload a PDF to get editable markdown format that can be output as PDF, HTML, ePub. Helpful for transcription work.
