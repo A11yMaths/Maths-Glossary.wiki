@@ -2,7 +2,30 @@ This is where we create stories about each meeting so that we know what we are t
 
 The aim of this group is to progress accessible mathematical material across the HE sector. We wish to pool our knowledge and expertise and cut down the duplication of effort. We also hope to be a one-stop resource for anyone wanting to work on accessible maths.
 
-## Next meeting: 16 May 2022, 3pm to 4pm via Zoom
+## Next meeting: 20 June, 3pm to 4pm
+
+## 16 May 2022, 3pm to 4pm via Zoom
+### Actions:
+- Infty reader might be a good one to try for converting PDFs to latex-like format. Lilian
+- Members to email Lilian Joy if you would like to contribute to the ATHEN white paper.
+
+### Meeting notes:
+- We welcomed new members Emma Cliffe from University of Bath (R + accessibility expert) and Konstantina Zerva, University of Edinburgh (STACK). Also in attendance, University of York interns, Rebecca Edmonds and Cordelia Webb. Ben Watson and Jim Tyson, UCL, have joined the group but were unable to make  the meeting.
+- The group is now officially known as the Jisc Accessible Maths Working Group, **Jisc AC Maths** for short.
+- Jill has found some Maths subject groups who may be interested in the outputs from this group, but there is no other active group that deals with Maths and Accessibility on JISCmail lists. 
+- We agreed it would be good to target some maths accessibility resources at student support staff, Graduate Teaching Assistants and transcribers who work with STEM students.
+- [Digital Accessibility Awareness Week - University of Westminster Tickets | Eventbrite](https://www.eventbrite.co.uk/e/digital-accessibility-awareness-week-university-of-westminster-tickets-337957970387) - featuring Jim Tyson, UCL.
+- We discussed the ATHEN STEM whitepaper on the state of maths accessibility in HE.  
+- We confirmed the line up for the 1 June [Jisc Accessibility Drop-in clinic](https://beta.jisc.ac.uk/training/accessibility-drop-in-clinic): Jill and Lilian to introduce, followed by Emma, Lilian and Cordelia, Luke and Konstantina.
+- Accessibility of Microsoft Equation Editor maths. On the whole it's accessible but it depends on whether screen reader manufacturers have made their software compatible to read out the maths. Software like Blackboard Ally can't detect the OLE object that is generated. 
+
+**Member updates - York**
+- [Mathpix tool for easily converting PDFs to other formats with accessible maths](https://youtu.be/4Q1Qj3Go3yI) [1m40s youtube]. Works well for Stage 1 level of mathematics. Upload a PDF to get editable markdown format that can be output as PDF, HTML, ePub. Helpful for transcription work.
+- Working on R accessibility template
+- [LaTeX packages that work with the Accessibility package](https://docs.google.com/spreadsheets/d/1PK2cGVx_ptbp-lCB2u8o2TheHD3vb0p5kar0NjLjz50/edit#gid=1750138273)
+
+**Member updates - Newcastle**
+- Eassessment in Mathematical Sciences ([EAMS](https://eams.ncl.ac.uk/)) conference organised by the University, 13 - 24 June, 9am to 10am and 4pm to 5pm.
 
 ## 14 April 2022, 3pm to 4pm via Zoom
 
