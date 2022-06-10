@@ -41,6 +41,12 @@
 * **Twitter handle:** [@christianp](https://twitter.com/christianp)
 * **Interests:** e-assessment; presenting mathematics on the web; digital accessibility. I'm the lead developer of [Numbas](https://www.numbas.org.uk) and my team also produces [Chirun](https://github.com/chirun-ncl/chirun).
 
+### Konstantina Zerva
+* **Institution:** The University of Edinburgh, School of Mathematics
+* **Role:** Facilitator of Technology Enhanced Learning
+* **Twitter handle:** [@KonstantinZerva] (https://twitter.com/KonstantinZerva)
+* **Interests:** e-assessment of Mathematics and Sciences; interactive graphs.
+
 ### Template
 * **Institution:**
 * **Role:** 
