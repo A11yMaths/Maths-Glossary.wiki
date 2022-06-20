@@ -49,9 +49,9 @@
 
 ### Emma Cliffe
 * **Institution:** University of Bath
-* **Role:** Head of the Mathematics Resources Centre
-* **Twitter handle:** 
-* **Interests:** Access to programmes of study which contain substantial quantities of mathematics
+* **Role:** Head of the Mathematics Resources Centre (MASH)
+* **Twitter handle:** [@EHCliffe](https://twitter.com/ehcliffe)
+* **Interests:** Access to programmes of study which contain substantial quantities of mathematics and see [MASH Mathematics Accessibility](https://www.bath.ac.uk/projects/mathematics-accessibility/)
 
 ### Template
 * **Institution:**
