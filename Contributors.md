@@ -47,6 +47,12 @@
 * **Twitter handle:** [@KonstantinZerva] (https://twitter.com/KonstantinZerva)
 * **Interests:** e-assessment of Mathematics and Sciences; interactive graphs.
 
+### Emma Cliffe
+* **Institution:** University of Bath
+* **Role:** Head of the Mathematics Resources Centre
+* **Twitter handle:** 
+* **Interests:** Access to programmes of study which contain substantial quantities of mathematics
+
 ### Template
 * **Institution:**
 * **Role:** 
