@@ -56,6 +56,9 @@ Used to create accessible online presentations for web browsers using HTML and C
 Jupyter Notebooks is an open-source web application for building interactive textbook type activities using popular coding and data visualisation languages and libraries, including: Python, Julia, R, C++, Scheme, and Ruby. 40 different language are supported and notebooks can be shared using shared file storage, GitHub, or using the [public nbViewer site](https://nbviewer.org/). The tool can also plug into big data, allowing the use of pre-existing datasets to provide authentic activities for students to perform. More information at the [Jupyter Notebooks main website](https://jupyter.org/).
 **Related:** [Edina Noteable](#E)
 
+### JSXGraph
+JSXGraph is a cross-browser library for interactive geometry, function plotting, charting, and data visualization in a web browser. More information at: https://jsxgraph.uni-bayreuth.de/wp/ and https://github.com/jsxgraph
+
 ## K
 
 ## L
