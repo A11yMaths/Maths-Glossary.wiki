@@ -115,6 +115,9 @@ A statistical software package. Information from the makers IBM on [their websit
 STACK is n online assessment system for mathematics and STEM, designed to enable students to answer questions with a mathematical expression and
 provides sophisticated feedback. STACK provides a question type for the Moodle and [ILIAS](https://github.com/ilifau/assStackQuestion/) learning environments and it can be integrated into other systems using LTI. STACK uses the computer algebra system Maxima to power the assessment system. STACK provides fully support for scientific units and numerical answers. STACK questions can have embedded videos, plots and interactive diagrams. More information about STACK can be fing in the [STACK demonstration site](https://stack-demo.maths.ed.ac.uk/demo/).
 
+### SVG images
+Scalable Vector Graphics (SVG) is an XML-based vector image format for defining two-dimensional graphics, having support for interactivity and animation. The SVG format stores images as vectors and the images can be resized to any dimension without losing any quality. In a learning context, an SVG file is an excellent option because it creates really sharp images which are good for people with vision impairments.
+
 ## T
 
 ## U
