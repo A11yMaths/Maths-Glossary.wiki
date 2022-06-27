@@ -79,8 +79,7 @@ Open source cross-browser JavaScript library used to display mathematical notati
 ### [MathML](https://www.w3.org/Math/)
 Mathematical Markup Language is used to display mathematical and scientific notation on web pages (standard HTML has no tags to markup mathematical expressions). MathML can also be used for print typesetting. MathML tags can describe the presentation as well as the semantics of an equation so that blind and visually impaired readers can understand the significance/role of individual elements and the meaning of the equations. Web pages need to call the MathsJax library in order to display information coded with MathML. [Information on MathML](https://www.w3.org/Math/).
 
-### [Maxima]
-Maxima is a Computer Algebra System (CAS) for the manipulation of symbolic and numerical expressions, including differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations, systems of linear equations, polynomials, sets, lists, vectors, matrices and tensors.
+### [Maxima] Maxima is a Computer Algebra System (CAS) for the manipulation of symbolic and numerical expressions, including differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations, systems of linear equations, polynomials, sets, lists, vectors, matrices and tensors.
 
 ## N
 ### [Numbas](https://www.numbas.org.uk/)
