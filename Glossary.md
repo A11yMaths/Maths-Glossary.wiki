@@ -56,7 +56,7 @@ Used to create accessible online presentations for web browsers using HTML and C
 Jupyter Notebooks is an open-source web application for building interactive textbook type activities using popular coding and data visualisation languages and libraries, including: Python, Julia, R, C++, Scheme, and Ruby. 40 different language are supported and notebooks can be shared using shared file storage, GitHub, or using the [public nbViewer site](https://nbviewer.org/). The tool can also plug into big data, allowing the use of pre-existing datasets to provide authentic activities for students to perform. More information at the [Jupyter Notebooks main website](https://jupyter.org/).
 **Related:** [Edina Noteable](#E)
 
-### JSXGraph
+### [JSXGraph]
 JSXGraph is a cross-browser library for interactive geometry, function plotting, charting, and data visualization in a web browser. More information at: https://jsxgraph.uni-bayreuth.de/wp/ and https://github.com/jsxgraph
 
 ## K
@@ -78,6 +78,9 @@ Open source cross-browser JavaScript library used to display mathematical notati
 
 ### [MathML](https://www.w3.org/Math/)
 Mathematical Markup Language is used to display mathematical and scientific notation on web pages (standard HTML has no tags to markup mathematical expressions). MathML can also be used for print typesetting. MathML tags can describe the presentation as well as the semantics of an equation so that blind and visually impaired readers can understand the significance/role of individual elements and the meaning of the equations. Web pages need to call the MathsJax library in order to display information coded with MathML. [Information on MathML](https://www.w3.org/Math/).
+
+### [Maxima]
+Maxima is a Computer Algebra System (CAS) for the manipulation of symbolic and numerical expressions, including differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations, systems of linear equations, polynomials, sets, lists, vectors, matrices and tensors.
 
 ## N
 ### [Numbas](https://www.numbas.org.uk/)
