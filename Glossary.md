@@ -111,6 +111,10 @@ An open source Integrated Development Environment (IDE) for using the programmin
 ### [SPSS](https://www.ibm.com/uk-en/products/spss-statistics)
 A statistical software package. Information from the makers IBM on [their website](https://www.ibm.com/uk-en/products/spss-statistics).
 
+### [STACK](https://stack-assessment.org/)
+STACK is n online assessment system for mathematics and STEM, designed to enable students to answer questions with a mathematical expression and
+provides sophisticated feedback. STACK provides a question type for the Moodle and [ILIAS](https://github.com/ilifau/assStackQuestion/) learning environments and it can be integrated into other systems using LTI. STACK uses the computer algebra system Maxima to power the assessment system. STACK provides fully support for scientific units and numerical answers. STACK questions can have embedded videos, plots and interactive diagrams. More information about STACK can be fing in the [STACK demonstration site](https://stack-demo.maths.ed.ac.uk/demo/).
+
 ## T
 
 ## U
