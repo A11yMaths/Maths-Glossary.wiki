@@ -82,6 +82,9 @@ Mathematical Markup Language is used to display mathematical and scientific nota
 ### [Maxima](https://maxima.sourceforge.io/)
 Maxima is a Computer Algebra System (CAS) for the manipulation of symbolic and numerical expressions, including differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations, systems of linear equations, polynomials, sets, lists, vectors, matrices and tensors. A very good introduction is given in [Minimal Maxima](https://maxima.sourceforge.io/docs/tutorial/en/minimal-maxima.pdf).
 
+### [Mathpix](https://www.mathpix.com)
+Mathpix is a conversion tool that can convert handwritten maths, images and PDFs to a range of outputs including Markdown, LaTeX (including straight to Overleaf), DOCX, Excel or even ChemDraw. It also has a markdown editor. 
+
 ## N
 ### [Numbas](https://www.numbas.org.uk/)
 Maths electronic assessment tool for creating tests. [LaTeX format equations](https://docs.numbas.org.uk/en/latest/latex.html), text-based content, videos, and interactive diagrams are supported. The tool is free and was developed at the University of Newcastle. Tests can be created as SCORM packages (Shareable Content Object Reference Model) and deployed via VLEs such as Blackboard and Moodle, so that student engagement and scores can be logged. [Numbas has shared database](https://numbas.mathcentre.ac.uk/explore) of maths problems to provide a starting point for instructors' use. [More information at the Numbas website](https://www.numbas.org.uk/).
