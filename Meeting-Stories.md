@@ -10,6 +10,10 @@ The aim of this group is to progress accessible mathematical material across the
 * Send out an initial email to the mailing list
 * Shazia to show the automated RMD process at a future meeting
 
+### Meeting notes:
+- We welcomed new members Norman Gray (University of Glasgow) Morgiane Richard (Aberdeen), David Hodge (Glasgow Caledonia University), Shazia Ahmed (University of Glasgow), Ben Watson (University of Central London), Jim Tyson (University of Central London)
+- The new [JISC mailing list](http://jiscmail.ac.uk/accessible-maths) has been set up and is gaining members. We discussed how to encourage participation and encourage members to ask questions.
+
 ### Member updates:
 #### York
 * [Mathpix](https://mathpix.com/) is quite effective for transcription. Converts PDF to markdown format.
@@ -55,10 +59,6 @@ The aim of this group is to progress accessible mathematical material across the
 
 #### Brighton
 * A new learning technologist for STEM has been recruited who has a background in accessibility. 
-
-### Meeting notes:
-- We welcomed new members Norman Gray (University of Glasgow) Morgiane Richard (Aberdeen), David Hodge (Glasgow Caledonia University), Shazia Ahmed (University of Glasgow), Ben Watson (University of Central London), Jim Tyson (University of Central London)
-- The new [JISC mailing list](http://jiscmail.ac.uk/accessible-maths) has been set up and is gaining members. We discussed how to encourage participation and encourage members to ask questions.
 
 ## 16 May 2022, 3pm to 4pm via Zoom
 ### Actions:
