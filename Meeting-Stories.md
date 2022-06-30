@@ -6,10 +6,9 @@ The aim of this group is to progress accessible mathematical material across the
 
 ## 20 June, 3pm to 4pm
 ### Actions:
-Members of the group to send Lilian Joy an email with their github username or email address to be added.
-Lilian Joy to ask Josh Lim if he would like to join
-Send out an initial email to the mailing list
-Shazia to show the automated RMD process at a future meeting
+* Members of the group to send Lilian Joy an email with their github username or email address to be added.
+* Send out an initial email to the mailing list
+* Shazia to show the automated RMD process at a future meeting
 
 ### Member updates:
 #### York
