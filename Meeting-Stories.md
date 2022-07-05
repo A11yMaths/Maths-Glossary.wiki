@@ -11,7 +11,7 @@ The aim of this group is to progress accessible mathematical material across the
 * Shazia to show the automated RMD process at a future meeting
 
 ### Meeting notes:
-- We welcomed new members Norman Gray (University of Glasgow) Morgiane Richard (Aberdeen), David Hodge (Glasgow Caledonia University), Shazia Ahmed (University of Glasgow), Ben Watson (University of Central London), Jim Tyson (University of Central London)
+- We welcomed new members Norman Gray (University of Glasgow) Morgiane Richard (Aberdeen), David Hodge (Glasgow Caledonia University), Shazia Ahmed (University of Glasgow), Ben Watson (University College London), Jim Tyson (University of Central London)
 - The new [JISC mailing list](http://jiscmail.ac.uk/accessible-maths) has been set up and is gaining members. We discussed how to encourage participation and encourage members to ask questions.
 
 ### Member updates:
@@ -31,7 +31,7 @@ The aim of this group is to progress accessible mathematical material across the
 * A couple of people from [MEI](https://mei.org.uk/) came to the last maths and stats digital accessibility group and hoping someone might join this group.
 * Looking at gathering feedback about what really matters to students with accessible maths. Would be interested in whether anyone else done any surveys of students about what they currently use/find useful/would like?
 
-#### University of Central London (UCL)
+#### University College London (UCL)
 * Some solutions are too advances for some lecturers eg Pandoc so working on finding the minimum you can to for accessibility - to recommend to lecturers. 
 * Working with the Thomas Pocklington Trust to develop some minimum standards for designing ​accessible STEM content so it would be great to collaborate on this with the group? 
 
