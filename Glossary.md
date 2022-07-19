@@ -37,6 +37,9 @@ Easy-to-use tool from Texthelp for students and teachers. EquatIO is used to cre
 ## F
 
 ## G
+### [GeoGebra](https://www.geogebra.org/)
+GeoGebra is a free mathematical software that includes an online calculator, graphing tool and spreadsheet capability. It also has a host of classroom resources and interactive applets. 
+
 ### [Grackle](https://www.grackledocs.com/)
 Grackle is an accessibility checker for Google Docs, and can help to generate more accessible PDFs (compared to saving as a PDF from Google Docs). [About Grackledocs](https://www.grackledocs.com/).
 
