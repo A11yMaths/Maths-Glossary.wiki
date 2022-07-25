@@ -53,6 +53,12 @@
 * **Twitter handle:** [@EHCliffe](https://twitter.com/ehcliffe)
 * **Interests:** Access to programmes of study which contain substantial quantities of mathematics and see [MASH Mathematics Accessibility](https://www.bath.ac.uk/projects/mathematics-accessibility/)
 
+### David Hodge
+* **Institution:** Glasgow Caledonian University
+* **Role:** Academic Development Tutor in Maths
+* **Twitter handle:** 
+* **Interests:** I've been developing learning resources for modules I teach for quite a few years now, so have worked with a fairly large range of development environments. Recently for accessible resources I've been primarily working with how to generate high quality HTML outputs from LaTeX (with PDF simultaneously available). So I've been working with Markdown in various forms, like Bookdown/RMarkdown.
+
 ### Template
 * **Institution:**
 * **Role:** 
