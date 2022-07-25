@@ -6,6 +6,9 @@ Ally is an add-on to the Blackboard, Moodle or Canvas VLE (Ally for web is a sis
 ### [Beamer](https://latex-beamer.com/)
 Beamer (~Bee-muh) is a LaTeX editor for creating slides featuring overlays and animation. It is an alternative to PowerPoint and provides support for more complex mathematical notation. Use Beamer to create macros for use within a LaTeX source file. Using Beamer requires knowledge of LaTeX. In terms of accessibility the drawback is that the output is PDF and therefore extra work may be needed to ensure that the content is tagged for accessibility and that the equations contained have the correct descriptive information.
 
+### [Bookdown](https://bookdown.org/)
+Bookdown is a package for use in R (the statistical programming language) designed for converting R Markdown documents into a variety of print-ready outputs, including HTML, PDF and Word. At its heart it's a package which uses Pandoc (with lots of fancy options) to convert your source document into the output of your choice, while offering strong support for objects you can first create in R, like graphical plots.
+
 ### [Brickfield](https://www.brickfield.ie/brickfield-accessibility-toolkit/)
 [Brickfield Moodle Accessibility Toolkit](https://www.brickfield.ie/brickfield-accessibility-toolkit/) is a plugin for the Moodle VLE for finding issues in Moodle content, fixing the content automatically and using triage interfaces and futureproofing the platform with improvements to the Moodle workflows and user interface. It enables students to download alternative document formats from the file resources uploaded by the teacher including as Word Documents, Tagged PDFs, Mp3 - with seven different speed, .mobi, epub, daisy and braille.
 
@@ -76,6 +79,10 @@ An option for transforming LaTeX to XML. More details on the [LaTeXML site](http
 A package to convert LaTeX to html. There is a [tutorial](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki) written by Nic Freeman at the University of Sheffield.
 
 ## M
+### [R Markdown](https://rmarkdown.rstudio.com/)
+R Markdown is a variant of Markdown designed to integrate with the features of the R statistical programming language. It is a format for documents which is based upon plaintext language syntax, while incorporating various standard notations for links, images etc.. (i.e. formatted text). R Markdown is similar to standard Markdown but with additional support for a variety of R-specific objects like R-code and R data objects (it also supports other languages like Python). The RStudio software offers a range of conversion output formats from R Markdown, such as HTML, PDF, Beamer, MS Word.
+
+
 ### [MathJax](https://www.mathjax.org/)
 Open source cross-browser JavaScript library used to display mathematical notation in web browsers. Install MathJax on your server and link to web pages to display notation written in LaTeX or MathML markup. [More information at the MathJax website](https://www.mathjax.org/).
 
