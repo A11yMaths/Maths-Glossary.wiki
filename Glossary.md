@@ -79,9 +79,6 @@ An option for transforming LaTeX to XML. More details on the [LaTeXML site](http
 A package to convert LaTeX to html. There is a [tutorial](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki) written by Nic Freeman at the University of Sheffield.
 
 ## M
-### [R Markdown](https://rmarkdown.rstudio.com/)
-R Markdown is a variant of Markdown designed to integrate with the features of the R statistical programming language. It is a format for documents which is based upon plaintext language syntax, while incorporating various standard notations for links, images etc.. (i.e. formatted text). R Markdown is similar to standard Markdown but with additional support for a variety of R-specific objects like R-code and R data objects (it also supports other languages like Python). The RStudio software offers a range of conversion output formats from R Markdown, such as HTML, PDF, Beamer, MS Word.
-
 
 ### [MathJax](https://www.mathjax.org/)
 Open source cross-browser JavaScript library used to display mathematical notation in web browsers. Install MathJax on your server and link to web pages to display notation written in LaTeX or MathML markup. [More information at the MathJax website](https://www.mathjax.org/).
