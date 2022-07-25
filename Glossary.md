@@ -80,6 +80,9 @@ A package to convert LaTeX to html. There is a [tutorial](https://github.com/nic
 
 ## M
 
+### [Markdown](https://www.markdownguide.org/)
+Markdown is a format for text files designed around being readable with any text editor, but while incorporating a limited set of standard syntaxes to cope with frequent examples of _formatted text_, like links, images, tables, bold and italic. Many variants of Markdown have been invented for use in more specialized fields, such as [RMarkdown](#RMarkdown).
+
 ### [MathJax](https://www.mathjax.org/)
 Open source cross-browser JavaScript library used to display mathematical notation in web browsers. Install MathJax on your server and link to web pages to display notation written in LaTeX or MathML markup. [More information at the MathJax website](https://www.mathjax.org/).
 
