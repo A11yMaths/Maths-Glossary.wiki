@@ -63,10 +63,10 @@
 * **Institution:** University of Bath 
 * **Role:** Learning Technologist
 * **Twitter handle:** [@limlearning](https://twitter.com/limlearning)
-* **Interests:** 
+* **Interests:** I aim to promote and support staff engagement with tools for STEM, including digital accessibility and inclusion. I maintain/write the University of Bath's [Writing Accessibility Technical Content resources](https://teachinghub.bath.ac.uk/writing-accessible-technical-content/).
 
 ### Template
 * **Institution:**
 * **Role:** 
 * **Twitter handle:** 
-* **Interests:**  I aim to promote and support staff engagement with tools for STEM, including digital accessibility and inclusion. I maintain/write the University of Bath's [Writing Accessibility Technical Content resources](https://teachinghub.bath.ac.uk/writing-accessible-technical-content/).
+* **Interests:**  
