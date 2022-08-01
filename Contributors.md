@@ -59,8 +59,14 @@
 * **Twitter handle:** 
 * **Interests:** I've been developing learning resources for modules I teach for quite a few years now, so have worked with a fairly large range of development environments. Recently for accessible resources I've been primarily working with how to generate high quality HTML outputs from LaTeX (with PDF simultaneously available). So I've been working with Markdown in various forms, like Bookdown/RMarkdown.
 
+### Josh Lim
+* **Institution:** University of Bath 
+* **Role:** Learning Technologist
+* **Twitter handle:** [@limlearning](https://twitter.com/limlearning)
+* **Interests:** 
+
 ### Template
 * **Institution:**
 * **Role:** 
 * **Twitter handle:** 
-* **Interests:** 
+* **Interests:**  I aim to promote and support staff engagement with tools for STEM, including digital accessibility and inclusion. I maintain/write the University of Bath's [Writing Accessibility Technical Content resources](https://teachinghub.bath.ac.uk/writing-accessible-technical-content/).
