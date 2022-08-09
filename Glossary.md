@@ -133,6 +133,8 @@ provides sophisticated feedback. STACK provides a question type for the Moodle a
 Scalable Vector Graphics (SVG) is an XML-based vector image format for defining two-dimensional graphics, having support for interactivity and animation. The SVG format stores images as vectors and the images can be resized to any dimension without losing any quality. In a learning context, an SVG file is an excellent option because it creates really sharp images which are good for people with vision impairments.
 
 ## T
+### TikZ
+A LaTeX package which creates graphic elements such as graphs, diagrams and charts.
 
 ## U
 
