@@ -109,6 +109,11 @@ A tool that can convert documents between a wide range of file types.
 ### [plasTeX](https://github.com/plastex/plastex)
 A Python package that converts LaTeX documents into a variety of formats, including HTML.
 
+### [PreTeXt](https://pretextbook.org/)
+> An authoring and publishing system for authors of textbooks, research articles, and monographs, especially in STEM disciplines.
+> The best of DocBook, LaTeX, and HTML.
+> Outputs: print, PDF, web, EPUB, Jupyter Notebooks, braille, …
+
 ## Q
 
 ## R
