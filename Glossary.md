@@ -115,6 +115,11 @@ A Python package that converts LaTeX documents into a variety of formats, includ
 > Outputs: print, PDF, web, EPUB, Jupyter Notebooks, braille, …
 
 ## Q
+### Quarto
+[Quarto](https://quarto.org) is an open source publishing system built on Pandoc largely created by [Posit](https://posit.co) (formerly Rstudio). It is a markdown-based **language agnostic** successor to R Markdown/bookdown.
+- compared to RMarkdown/bookdown it removes overhead of having any knowledge of R (sometimes a blocker for those just making maths lecture notes). You can still compile from Rstudio, but also VSCode, Jupyter and others editors.
+- Quarto supporting Python, R, Jupyter, Observable JS.
+- Existing content written for RMarkdown/bookdown/revealjs *should* just work - see [FAQ for R Markdown Users](https://quarto.org/docs/faq/rmarkdown.html).
 
 ## R
 ### [reveal.js](https://revealjs.com/)
