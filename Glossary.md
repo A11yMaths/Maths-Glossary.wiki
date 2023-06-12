@@ -92,6 +92,9 @@ Mathematical Markup Language is used to display mathematical and scientific nota
 ### [Mathpix](https://www.mathpix.com)
 Mathpix is a conversion tool that can convert handwritten maths, images and PDFs to a range of outputs including Markdown, LaTeX (including straight to Overleaf), DOCX, Excel or even ChemDraw. It also has a markdown editor. 
 
+### [MathType](https://www.wiris.com/en/mathtype/)
+MathType is a formula editor and equation writer by the company, Design Science. Also known as Wiris MathType, it is the Maths editor found in the Blackboard VLE. It can also be bought as an add-on for Microsoft Office.
+
 ### [Maxima](https://maxima.sourceforge.io/)
 Maxima is a Computer Algebra System (CAS) for the manipulation of symbolic and numerical expressions, including differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations, systems of linear equations, polynomials, sets, lists, vectors, matrices and tensors. A very good introduction is given in [Minimal Maxima](https://maxima.sourceforge.io/docs/tutorial/en/minimal-maxima.pdf).
 
