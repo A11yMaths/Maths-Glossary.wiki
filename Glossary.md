@@ -103,6 +103,8 @@ Maxima is a Computer Algebra System (CAS) for the manipulation of symbolic and n
 Maths electronic assessment tool for creating tests. [LaTeX format equations](https://docs.numbas.org.uk/en/latest/latex.html), text-based content, videos, and interactive diagrams are supported. The tool is free and was developed at the University of Newcastle. Tests can be created as SCORM packages (Shareable Content Object Reference Model) and deployed via VLEs such as Blackboard and Moodle, so that student engagement and scores can be logged. [Numbas has shared database](https://numbas.mathcentre.ac.uk/explore) of maths problems to provide a starting point for instructors' use. [More information at the Numbas website](https://www.numbas.org.uk/).
 
 ## O
+### [Onenote Math Assistant](https://support.microsoft.com/en-gb/topic/learning-tools-eff7f7e3-7e21-42f0-a6f1-da7027f98261#Category=Math)
+Microsoft OneNote has maths features students may find useful for notetaking and learning maths.
 
 ### [Overleaf](https://www.overleaf.com/)
 Overleaf is an online collaborative LaTeX editor. 
