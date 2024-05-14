@@ -134,7 +134,7 @@ A Python package that converts LaTeX documents into a variety of formats, includ
 reveal.js is an open source HTML presentation framework.
 
 ### [RMarkdown](https://rmarkdown.rstudio.com/)
-RMarkdown allows output of HTML that can be rendered with MathJax which works well with assistive technologies. The Learning and Teaching Hub at University of Bath have guidance on [using RMarkdown to create content](https://teachinghub.bath.ac.uk/accessible-maths-with-rmarkdown-guidance/).
+RMarkdown allows output of HTML that can be rendered with MathJax which works well with assistive technologies. See [Authoring books and technical documents with Rmarkdown](https://bookdown.org/yihui/bookdown/).
 
 ### [RStudio](https://www.rstudio.com/)
 An open source Integrated Development Environment (IDE) for using the programming language R for data analysis and graphing. Information is given about the digital accessibility of R  on the [support pages](https://support.rstudio.com/hc/en-us/articles/360044226673-RStudio-Accessibility-Features).
