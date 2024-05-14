@@ -141,7 +141,7 @@ An open source Integrated Development Environment (IDE) for using the programmin
 
 ## S
 ### [SPSS](https://www.ibm.com/uk-en/products/spss-statistics)
-A statistical software package. Information from the makers IBM on [their website](https://www.ibm.com/uk-en/products/spss-statistics).
+A statistical software package. Information from the makers IBM on [the SPSS website](https://www.ibm.com/uk-en/products/spss-statistics).
 
 ### [STACK](https://stack-assessment.org/)
 STACK is n online assessment system for mathematics and STEM, designed to enable students to answer questions with a mathematical expression and
